@@ -1,0 +1,527 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4F14DF3A2EC8C61100D87124 /* Swinject in Frameworks */ = {isa = PBXBuildFile; productRef = 4F14DF392EC8C61100D87124 /* Swinject */; };
+		4F14DF3D2EC8C6B800D87124 /* FeaturesHome in Frameworks */ = {isa = PBXBuildFile; productRef = 4F14DF3C2EC8C6B800D87124 /* FeaturesHome */; };
+		4F14DF402EC8D7D100D87124 /* FeaturesDetails in Frameworks */ = {isa = PBXBuildFile; productRef = 4F14DF3F2EC8D7D100D87124 /* FeaturesDetails */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4FE9A3372EC8AE99003BFB22 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4FE9A3182EC8AE98003BFB22 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4FE9A31F2EC8AE98003BFB22;
+			remoteInfo = RedditHome;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4FE9A3202EC8AE98003BFB22 /* RedditHome.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RedditHome.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4FE9A3362EC8AE99003BFB22 /* RedditHomeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RedditHomeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		4FE9A3482EC8AE99003BFB22 /* Exceptions for "RedditHome" folder in "RedditHome" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 4FE9A31F2EC8AE98003BFB22 /* RedditHome */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		4FE9A3222EC8AE98003BFB22 /* RedditHome */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4FE9A3482EC8AE99003BFB22 /* Exceptions for "RedditHome" folder in "RedditHome" target */,
+			);
+			path = RedditHome;
+			sourceTree = "<group>";
+		};
+		4FE9A3392EC8AE99003BFB22 /* RedditHomeTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RedditHomeTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4FE9A31D2EC8AE98003BFB22 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F14DF3D2EC8C6B800D87124 /* FeaturesHome in Frameworks */,
+				4F14DF3A2EC8C61100D87124 /* Swinject in Frameworks */,
+				4F14DF402EC8D7D100D87124 /* FeaturesDetails in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4FE9A3332EC8AE99003BFB22 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4F14DF382EC8C61100D87124 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4FE9A3172EC8AE98003BFB22 = {
+			isa = PBXGroup;
+			children = (
+				4FE9A3222EC8AE98003BFB22 /* RedditHome */,
+				4FE9A3392EC8AE99003BFB22 /* RedditHomeTests */,
+				4F14DF382EC8C61100D87124 /* Frameworks */,
+				4FE9A3212EC8AE98003BFB22 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4FE9A3212EC8AE98003BFB22 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4FE9A3202EC8AE98003BFB22 /* RedditHome.app */,
+				4FE9A3362EC8AE99003BFB22 /* RedditHomeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4FE9A31F2EC8AE98003BFB22 /* RedditHome */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4FE9A3492EC8AE99003BFB22 /* Build configuration list for PBXNativeTarget "RedditHome" */;
+			buildPhases = (
+				4FE9A31C2EC8AE98003BFB22 /* Sources */,
+				4FE9A31D2EC8AE98003BFB22 /* Frameworks */,
+				4FE9A31E2EC8AE98003BFB22 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4FE9A3222EC8AE98003BFB22 /* RedditHome */,
+			);
+			name = RedditHome;
+			packageProductDependencies = (
+				4F14DF392EC8C61100D87124 /* Swinject */,
+				4F14DF3C2EC8C6B800D87124 /* FeaturesHome */,
+				4F14DF3F2EC8D7D100D87124 /* FeaturesDetails */,
+			);
+			productName = RedditHome;
+			productReference = 4FE9A3202EC8AE98003BFB22 /* RedditHome.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4FE9A3352EC8AE99003BFB22 /* RedditHomeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4FE9A34E2EC8AE99003BFB22 /* Build configuration list for PBXNativeTarget "RedditHomeTests" */;
+			buildPhases = (
+				4FE9A3322EC8AE99003BFB22 /* Sources */,
+				4FE9A3332EC8AE99003BFB22 /* Frameworks */,
+				4FE9A3342EC8AE99003BFB22 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4FE9A3382EC8AE99003BFB22 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4FE9A3392EC8AE99003BFB22 /* RedditHomeTests */,
+			);
+			name = RedditHomeTests;
+			packageProductDependencies = (
+			);
+			productName = RedditHomeTests;
+			productReference = 4FE9A3362EC8AE99003BFB22 /* RedditHomeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4FE9A3182EC8AE98003BFB22 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					4FE9A31F2EC8AE98003BFB22 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					4FE9A3352EC8AE99003BFB22 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 4FE9A31F2EC8AE98003BFB22;
+					};
+				};
+			};
+			buildConfigurationList = 4FE9A31B2EC8AE98003BFB22 /* Build configuration list for PBXProject "RedditHome" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4FE9A3172EC8AE98003BFB22;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4F942C182EC8BE22000645CD /* XCRemoteSwiftPackageReference "Swinject" */,
+				4F14DF3B2EC8C6AB00D87124 /* XCLocalSwiftPackageReference "../Packages/Features/Home" */,
+				4F14DF3E2EC8D7C600D87124 /* XCLocalSwiftPackageReference "../Packages/Features/Details" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4FE9A3212EC8AE98003BFB22 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4FE9A31F2EC8AE98003BFB22 /* RedditHome */,
+				4FE9A3352EC8AE99003BFB22 /* RedditHomeTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4FE9A31E2EC8AE98003BFB22 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4FE9A3342EC8AE99003BFB22 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4FE9A31C2EC8AE98003BFB22 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4FE9A3322EC8AE99003BFB22 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4FE9A3382EC8AE99003BFB22 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4FE9A31F2EC8AE98003BFB22 /* RedditHome */;
+			targetProxy = 4FE9A3372EC8AE99003BFB22 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4FE9A34A2EC8AE99003BFB22 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = F2FGTK55YB;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RedditHome/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ramirolvn.RedditHome;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4FE9A34B2EC8AE99003BFB22 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = F2FGTK55YB;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RedditHome/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ramirolvn.RedditHome;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4FE9A34C2EC8AE99003BFB22 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = F2FGTK55YB;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4FE9A34D2EC8AE99003BFB22 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = F2FGTK55YB;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4FE9A34F2EC8AE99003BFB22 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = F2FGTK55YB;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ramirolvn.RedditHomeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RedditHome.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RedditHome";
+			};
+			name = Debug;
+		};
+		4FE9A3502EC8AE99003BFB22 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = F2FGTK55YB;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ramirolvn.RedditHomeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RedditHome.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RedditHome";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4FE9A31B2EC8AE98003BFB22 /* Build configuration list for PBXProject "RedditHome" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4FE9A34C2EC8AE99003BFB22 /* Debug */,
+				4FE9A34D2EC8AE99003BFB22 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4FE9A3492EC8AE99003BFB22 /* Build configuration list for PBXNativeTarget "RedditHome" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4FE9A34A2EC8AE99003BFB22 /* Debug */,
+				4FE9A34B2EC8AE99003BFB22 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4FE9A34E2EC8AE99003BFB22 /* Build configuration list for PBXNativeTarget "RedditHomeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4FE9A34F2EC8AE99003BFB22 /* Debug */,
+				4FE9A3502EC8AE99003BFB22 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		4F14DF3B2EC8C6AB00D87124 /* XCLocalSwiftPackageReference "../Packages/Features/Home" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../Packages/Features/Home;
+		};
+		4F14DF3E2EC8D7C600D87124 /* XCLocalSwiftPackageReference "../Packages/Features/Details" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../Packages/Features/Details;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4F942C182EC8BE22000645CD /* XCRemoteSwiftPackageReference "Swinject" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Swinject/Swinject.git";
+			requirement = {
+				kind = exactVersion;
+				version = 2.10.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4F14DF392EC8C61100D87124 /* Swinject */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4F942C182EC8BE22000645CD /* XCRemoteSwiftPackageReference "Swinject" */;
+			productName = Swinject;
+		};
+		4F14DF3C2EC8C6B800D87124 /* FeaturesHome */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FeaturesHome;
+		};
+		4F14DF3F2EC8D7D100D87124 /* FeaturesDetails */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FeaturesDetails;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 4FE9A3182EC8AE98003BFB22 /* Project object */;
+}

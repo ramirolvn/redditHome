@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "container:../Packages/UIPackage">
+   </FileRef>
+   <FileRef
+      location = "container:../Packages/Features/Details">
+   </FileRef>
+   <FileRef
+      location = "container:../Packages/Features/Home">
+   </FileRef>
+   <FileRef
+      location = "container:RedditHome.xcodeproj">
+   </FileRef>
+</Workspace>
