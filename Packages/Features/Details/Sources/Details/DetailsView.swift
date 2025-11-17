@@ -40,27 +40,27 @@ private extension DetailsView {
     var imageSection: some View {
         Group {
             if let url = viewModel.post.imageURL {
-                ScrollView([.horizontal, .vertical]) {
-                    AsyncImage(url: url) { phase in
-                        switch phase {
-                        case .empty:
-                            ProgressView()
-                        case .success(let img):
-                            img
-                                .resizable()
-                                .scaledToFit()
-                                .fixedSize()
-                        case .failure:
-                            Image(systemName: "photo")
-                                .resizable()
-                                .scaledToFit()
-                        @unknown default:
-                            EmptyView()
-                        }
+                AsyncImage(url: url) { phase in
+                    switch phase {
+                    case .empty:
+                        ProgressView()
+                        
+                    case .success(let img):
+                        img
+                            .resizable()
+                            .scaledToFit()
+                            .frame(maxWidth: .infinity)
+                        
+                    case .failure:
+                        Image(systemName: "photo")
+                            .resizable()
+                            .scaledToFit()
+                            .frame(maxWidth: .infinity)
+                        
+                    @unknown default:
+                        EmptyView()
                     }
                 }
-                .frame(maxWidth: .infinity)
-                .clipped()
             }
         }
     }

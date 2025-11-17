@@ -15,6 +15,7 @@ public final class HomeViewModel {
     private let network: NetworkManagerProtocol
     private(set) public var posts: [Post?] = []
     private var imageCache = NSCache<NSString, UIImage>()
+    private var aspectRatioCache = [String: CGFloat]()
     
     public init(
         network: NetworkManagerProtocol = NetworkManager(),
@@ -41,15 +42,20 @@ public final class HomeViewModel {
         if let cached = imageCache.object(forKey: key) {
             return cached
         }
-
+        
         do {
             let (data, _) = try await URLSession.shared.data(from: url)
             if let img = UIImage(data: data) {
                 imageCache.setObject(img, forKey: key)
+                aspectRatioCache[url.absoluteString] = img.size.height / img.size.width
                 return img
             }
         } catch { return nil }
         
         return nil
+    }
+    
+    func aspectRatio(for url: URL) -> CGFloat? {
+        aspectRatioCache[url.absoluteString]
     }
 }

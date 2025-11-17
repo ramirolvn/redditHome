@@ -108,8 +108,14 @@ extension PostTableViewCell {
             hideImage()
             return
         }
-        
         currentImageURL = url
+        
+        if let aspect = viewModel.aspectRatio(for: url) {
+            let width = contentView.bounds.width - 24
+            imageHeightConstraint?.constant = width * aspect
+            postImageView.isHidden = false
+        }
+        
         loadPostImage(from: url, using: viewModel)
     }
     
